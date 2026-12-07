@@ -1,7 +1,7 @@
 {
     "dependencies": {
-        "@astrojs/sitemap": "^3.7.6",
-        "astro": "^7.4.13"
+        "@astrojs/sitemap": "^3.7.7",
+        "astro": "^7.4.14"
     },
     "description": "Landing page de Nono's Burgers, hamburguesería en Los Barrios (Cádiz).",
     "devDependencies": {
